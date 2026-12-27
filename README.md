@@ -1,8 +1,8 @@
 <img src="assets/banner.svg" width="100%" alt="Felipe Almeida, desenvolvedor full stack. Uma bola de vôlei passa por front-end, API e banco de dados.">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/luis-felipe-costa-b7a635369"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="mailto:luisfelipedealmeidacosta04@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-13547A?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/luis-felipe-costa-b7a635369"><img alt="LinkedIn" src="assets/linkedin.svg"></a>
+  <a href="mailto:luisfelipedealmeidacosta04@gmail.com"><img alt="E-mail" src="assets/email.svg"></a>
 </p>
 
 ## Oi, eu sou o Felipe 👋
