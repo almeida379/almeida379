@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Felipe Almeida, dev full stack e atleta de vôlei de praia. Foto dele levantando a bola em um torneio na areia.">
+<img src="assets/banner.svg" width="100%" alt="Felipe Almeida, desenvolvedor full stack. Telas dos projetos Vacation Manager, Saber 50+ e Drivy.">
 
 <p align="center">
   <a href="https://almeida379.github.io"><img alt="Meu site" src="assets/site.svg"></a>
@@ -8,11 +8,11 @@
 
 ## Oi, eu sou o Felipe 👋
 
-Estudo Ciência da Computação na UNINASSAU, em Aracaju (2024–2028), e construo aplicações web da tela ao banco de dados. Também sou atleta profissional de vôlei de praia e falo inglês fluente, porque já morei nos Estados Unidos.
+Estudo Ciência da Computação na UNINASSAU, em Aracaju (2024–2028), e construo aplicações web da tela ao banco de dados. Falo inglês fluente, porque já morei nos Estados Unidos. Sou ex-atleta de vôlei de praia, e hoje meu foco é o desenvolvimento.
 
 **Procuro minha primeira vaga como desenvolvedor júnior full stack.**
 
-<h2><img src="assets/t-projetos.svg" width="100%" alt="O rali: meus projetos"></h2>
+<h2><img src="assets/t-projetos.svg" width="100%" alt="Projetos"></h2>
 
 ### 1. Vacation Manager: férias sem planilha
 
@@ -59,7 +59,18 @@ Desenvolvido com apoio do Lovable, uma ferramenta de IA. O código é privado, e
 
 **[Abrir a demonstração →](https://mobile-honeydew-snake-31.hostingersite.com)**
 
-### No aquecimento
+### 4. Portfólio esportivo: identidade visual e site
+
+<img src="assets/portfolio.jpg" width="100%" alt="Página inicial do portfólio esportivo de Felipe Almeida">
+
+**O problema:** reunir a carreira de um atleta em um só lugar e apresentá-la a clubes e patrocinadores. Usei a minha própria história como conteúdo.
+
+- Identidade própria: cores, tipografia e selo animado.
+- Página única que se adapta ao celular, com animações só em CSS.
+
+`HTML` `CSS` `Design responsivo`
+
+### Também trabalhei em
 
 [**Climapp**](https://github.com/almeida379/climapp_cc20262/tree/correcoes-climapp): app de clima em Flutter, da disciplina de mobile. A base é do professor; na minha branch corrigi defeitos e problemas de layout.
 
@@ -69,39 +80,16 @@ Desenvolvido com apoio do Lovable, uma ferramenta de IA. O código é privado, e
 | --- | --- | --- | --- |
 | React, TypeScript, JavaScript, HTML, CSS, Tailwind | C# e ASP.NET Core, Java e Spring Boot | PostgreSQL, SQLite, Supabase | Flutter |
 
-<h2><img src="assets/t-curriculo.svg" width="100%" alt="Meu currículo: areia e código"></h2>
-
-<img src="assets/podios.svg" width="100%" alt="Pódios: campeão nacional de clubes nos EUA, Rei da Praia 2023, Príncipe da Praia 2025, mais de 10 vezes campeão estadual e 1º no ranking estadual sub-23">
-
-**No código**
+<h2><img src="assets/t-curriculo.svg" width="100%" alt="Formação e idiomas"></h2>
 
 - **Formação:** Ciência da Computação, UNINASSAU, 2024–2028 (em andamento).
-- **Idiomas:** português e inglês fluente, com vivência nos Estados Unidos.
-- **Prática:** aplicações completas, com interface, API e banco de dados.
-
-**Na areia**
-
-| Ano | O que aconteceu |
-| --- | --- |
-| Hoje | Bolsista do time universitário da UNINASSAU, com foco no Circuito Brasileiro |
-| 2025 | Príncipe da Praia: 2º melhor atleta do Circuito Pé na Areia |
-| 2024 | Disputei as 12 etapas do Circuito Brasileiro Adulto e fiquei entre os 30 melhores do ranking |
-| 2023 | Rei da Praia, campeão do Circuito Pé na Areia e 1º no ranking estadual sub-23 |
-| 2018 | Campeão nacional de clubes nos EUA pelo Yosa Volleyball |
-| 2015 | Mundial Escolar de Vôlei de Praia pelo Brasil, aos 14 anos |
-
-> *"Os dias difíceis constroem campeões."*
-
-<h2><img src="assets/t-areia.svg" width="100%" alt="O que a areia me ensinou"></h2>
-
-- **São só dois em quadra.** Se eu não falo, a bola cai. No time de desenvolvimento, aviso cedo.
-- **O vento muda.** Eu me adapto e jogo o próximo ponto.
-- **Treino é repetição.** Aprendo tecnologia do mesmo jeito: construindo, errando e refazendo.
+- **Idiomas:** português nativo e inglês fluente.
+- **Currículo em PDF:** [português](https://almeida379.github.io/cv-felipe-almeida.pdf) e [inglês](https://almeida379.github.io/resume-felipe-almeida.pdf).
 
 <h2><img src="assets/t-english.svg" width="100%" alt="In English"></h2>
 
-I'm a Computer Science student and professional beach volleyball player from Aracaju, Brazil. I build full-stack web apps with React, .NET and Spring Boot. I speak fluent English, having lived in the United States, and I'm looking for a junior full-stack role.
+I'm a Computer Science student from Aracaju, Brazil, and a former beach volleyball player. I build full-stack web apps with React, .NET and Spring Boot. I speak fluent English, having lived in the United States, and I'm looking for a junior full-stack role.
 
 ---
 
-**Sua vez de sacar:** me chame no [LinkedIn](https://www.linkedin.com/in/luis-felipe-costa-b7a635369) ou por [e-mail](mailto:luisfelipedealmeidacosta04@gmail.com).
+**Vamos conversar?** Me chame no [LinkedIn](https://www.linkedin.com/in/luis-felipe-costa-b7a635369) ou por [e-mail](mailto:luisfelipedealmeidacosta04@gmail.com).
