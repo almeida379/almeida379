@@ -1,6 +1,7 @@
 <img src="assets/banner.svg" width="100%" alt="Felipe Almeida, dev full stack e atleta de vôlei de praia. Foto dele levantando a bola em um torneio na areia.">
 
 <p align="center">
+  <a href="https://almeida379.github.io"><img alt="Meu site" src="assets/site.svg"></a>
   <a href="https://www.linkedin.com/in/luis-felipe-costa-b7a635369"><img alt="LinkedIn" src="assets/linkedin.svg"></a>
   <a href="mailto:luisfelipedealmeidacosta04@gmail.com"><img alt="E-mail" src="assets/email.svg"></a>
 </p>
