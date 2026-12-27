@@ -31,7 +31,7 @@ Estudo Ciência da Computação na UNINASSAU, em Aracaju (2024–2028), e constr
 
 <a href="https://github.com/almeida379/saber-50-plus"><img src="assets/saber-50-plus.png" width="100%" alt="Tela inicial do Saber 50+ com categorias como tecnologia, culinária e música"></a>
 
-**O problema:** pessoas com mais de 50 anos têm muito a ensinar, e pouca tecnologia é pensada para elas. Projeto acadêmico.
+**O problema:** pessoas com mais de 50 anos têm muito a ensinar, e pouca tecnologia é pensada para elas. Projeto acadêmico feito por mim, do front-end ao banco de dados.
 
 - Cursos, projetos, comentários, inscrições e perfis em uma API REST.
 - Botão **Aa** em todas as telas: aumenta a letra e liga o alto contraste.
