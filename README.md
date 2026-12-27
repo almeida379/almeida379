@@ -84,6 +84,10 @@ Desenvolvido com apoio do Lovable, uma ferramenta de IA. O código é privado, e
 
 - **Formação:** Ciência da Computação, UNINASSAU, 2024–2028 (em andamento).
 - **Idiomas:** português nativo e inglês fluente.
+- **Cursos (DIO, 2026):**
+  - [Introdução à Criação de Prompts Inteligentes com a Microsoft](https://hermes.dio.me/certificates/NZWDIWNP.pdf), 1h, com patrocínio da Microsoft
+  - [Introdução ao Node.js](https://hermes.dio.me/certificates/YXVQ81EC.pdf), 1h
+  - [A Era da IA: Machine Learning, LLMs, IA Generativa e Agentes](https://hermes.dio.me/certificates/BVFXAJSJ.pdf), 2h
 - **Currículo em PDF:** [português](https://almeida379.github.io/cv-felipe-almeida.pdf) e [inglês](https://almeida379.github.io/resume-felipe-almeida.pdf).
 
 <h2><img src="assets/t-english.svg" width="100%" alt="In English"></h2>
